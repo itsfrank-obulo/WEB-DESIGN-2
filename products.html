@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - Kevin & Frank Dairy Cooperation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 bg-white shadow-md z-50">
+        <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-14 sm:h-16">
+                <a href="index.html" class="flex-shrink-0 hover:opacity-80 transition-opacity">
+                    <h1 class="text-sm sm:text-lg md:text-xl font-bold text-green-600">Kevin & Frank Dairy</h1>
+                </a>
+
+                <div class="flex items-center space-x-1 sm:space-x-3 md:space-x-5">
+                    <a href="index.html"
+                        class="flex flex-col sm:flex-row items-center sm:space-x-1 text-gray-700 hover:text-green-600">
+                        <svg class="w-4 h-4 sm:w-5 sm:h-5 text-green-600" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6">
+                            </path>
+                        </svg>
+                        <span class="text-[10px] sm:text-xs md:text-sm font-medium">Home</span>
+                    </a>
+                    <a href="products.html" class="flex flex-col sm:flex-row items-center sm:space-x-1 text-green-600">
+                        <svg class="w-4 h-4 sm:w-5 sm:h-5 text-green-700" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path>
+                        </svg>
+                        <span class="text-[10px] sm:text-xs md:text-sm font-medium">Products</span>
+                    </a>
+                    <a href="education.html"
+                        class="flex flex-col sm:flex-row items-center sm:space-x-1 text-gray-700 hover:text-green-600">
+                        <svg class="w-4 h-4 sm:w-5 sm:h-5 text-green-600" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253">
+                            </path>
+                        </svg>
+                        <span class="text-[10px] sm:text-xs md:text-sm font-medium">Education</span>
+                    </a>
+                    <a href="research.html"
+                        class="flex flex-col sm:flex-row items-center sm:space-x-1 text-gray-700 hover:text-green-600">
+                        <svg class="w-4 h-4 sm:w-5 sm:h-5 text-green-600" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z">
+                            </path>
+                        </svg>
+                        <span class="text-[10px] sm:text-xs md:text-sm font-medium">Research</span>
+                    </a>
+                    <a href="news.html"
+                        class="flex flex-col sm:flex-row items-center sm:space-x-1 text-gray-700 hover:text-green-600">
+                        <svg class="w-4 h-4 sm:w-5 sm:h-5 text-green-600" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2m-4-3H9M7 16h6M7 8h6v4H7V8z">
+                            </path>
+                        </svg>
+                        <span class="text-[10px] sm:text-xs md:text-sm font-medium">News</span>
+                    </a>
+                    <a href="about.html"
+                        class="flex flex-col sm:flex-row items-center sm:space-x-1 text-gray-700 hover:text-green-600">
+                        <svg class="w-4 h-4 sm:w-5 sm:h-5 text-green-600" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                        <span class="text-[10px] sm:text-xs md:text-sm font-medium">About</span>
+                    </a>
+                    <a href="contact.html"
+                        class="flex flex-col sm:flex-row items-center sm:space-x-1 text-gray-700 hover:text-green-600">
+                        <svg class="w-4 h-4 sm:w-5 sm:h-5 text-green-600" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z">
+                            </path>
+                        </svg>
+                        <span class="text-[10px] sm:text-xs md:text-sm font-medium">Contact</span>
+                    </a>
+                    <a href="login.html"
+                        class="flex flex-col sm:flex-row items-center sm:space-x-1 text-gray-700 hover:text-green-600">
+                        <svg class="w-4 h-4 sm:w-5 sm:h-5 text-green-600" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path>
+                        </svg>
+                        <span class="text-[10px] sm:text-xs md:text-sm font-medium">Login</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="pt-14 sm:pt-16">
+        <!-- Hero Section -->
+        <section class="relative h-64 md:h-80 overflow-hidden bg-green-600">
+            <img src="https://images.unsplash.com/photo-1760463921690-9bec0cc7d434?w=1600&h=600&fit=crop"
+                alt="Dairy Products" class="w-full h-full object-cover opacity-30">
+            <div class="absolute inset-0 flex items-center justify-center">
+                <div class="text-center text-white">
+                    <h1 class="text-4xl md:text-5xl font-bold mb-4">Our Premium Products</h1>
+                    <p class="text-lg md:text-xl">Fresh, quality dairy products delivered daily</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products Grid -->
+        <section class="py-12 md:py-16">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
+
+                    <!-- Product 1: Fresh Milk -->
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow">
+                        <img src="https://images.unsplash.com/photo-1569696074196-402ff5882e23?w=400&h=300&fit=crop"
+                            alt="Fresh Milk" class="w-full h-48 object-cover">
+                        <div class="p-5">
+                            <h3 class="text-xl font-bold text-gray-800 mb-2">Fresh Milk</h3>
+                            <p class="text-gray-600 mb-4 text-sm">Pure, pasteurized whole milk from our dairy farm. Rich
+                                in calcium and essential nutrients.</p>
+                            <div class="flex items-center justify-between">
+                                <span class="text-2xl font-bold text-green-600">KES 120</span>
+                                <span class="text-sm text-gray-500">per liter</span>
+                            </div>
+                            <button
+                                class="mt-4 w-full bg-green-600 hover:bg-green-700 text-white py-2 px-4 rounded-lg transition-colors">
+                                Order Now
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Product 2: Greek Yogurt -->
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow">
+                        <img src="https://images.unsplash.com/photo-1763825613390-287a9db0803d?w=400&h=300&fit=crop"
+                            alt="Greek Yogurt" class="w-full h-48 object-cover">
+                        <div class="p-5">
+                            <h3 class="text-xl font-bold text-gray-800 mb-2">Greek Yogurt</h3>
+                            <p class="text-gray-600 mb-4 text-sm">Thick, creamy yogurt with live cultures. Perfect for
+                                breakfast or snacks.</p>
+                            <div class="flex items-center justify-between">
+                                <span class="text-2xl font-bold text-green-600">KES 180</span>
+                                <span class="text-sm text-gray-500">per 500g</span>
+                            </div>
+                            <button
+                                class="mt-4 w-full bg-green-600 hover:bg-green-700 text-white py-2 px-4 rounded-lg transition-colors">
+                                Order Now
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Product 3: Premium Butter -->
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow">
+                        <img src="https://images.unsplash.com/photo-1660798670183-333ac43c3c4a?w=400&h=300&fit=crop"
+                            alt="Premium Butter" class="w-full h-48 object-cover">
+                        <div class="p-5">
+                            <h3 class="text-xl font-bold text-gray-800 mb-2">Premium Butter</h3>
+                            <p class="text-gray-600 mb-4 text-sm">Creamy, unsalted butter made from fresh cream. Ideal
+                                for cooking and baking.</p>
+                            <div class="flex items-center justify-between">
+                                <span class="text-2xl font-bold text-green-600">KES 450</span>
+                                <span class="text-sm text-gray-500">per 500g</span>
+                            </div>
+                            <button
+                                class="mt-4 w-full bg-green-600 hover:bg-green-700 text-white py-2 px-4 rounded-lg transition-colors">
+                                Order Now
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Product 4: Artisan Cheese -->
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow">
+                        <img src="https://images.unsplash.com/photo-1654184750621-1110fe5afcdc?w=400&h=300&fit=crop"
+                            alt="Artisan Cheese" class="w-full h-48 object-cover">
+                        <div class="p-5">
+                            <h3 class="text-xl font-bold text-gray-800 mb-2">Artisan Cheese</h3>
+                            <p class="text-gray-600 mb-4 text-sm">Handcrafted aged cheddar cheese with rich, bold
+                                flavor. Perfect for any occasion.</p>
+                            <div class="flex items-center justify-between">
+                                <span class="text-2xl font-bold text-green-600">KES 850</span>
+                                <span class="text-sm text-gray-500">per kg</span>
+                            </div>
+                            <button
+                                class="mt-4 w-full bg-green-600 hover:bg-green-700 text-white py-2 px-4 rounded-lg transition-colors">
+                                Order Now
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Product 5: Heavy Cream -->
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow">
+                        <img src="https://images.unsplash.com/flagged/photo-1568625365032-32ebd987d414?w=400&h=300&fit=crop"
+                            alt="Heavy Cream" class="w-full h-48 object-cover">
+                        <div class="p-5">
+                            <h3 class="text-xl font-bold text-gray-800 mb-2">Heavy Cream</h3>
+                            <p class="text-gray-600 mb-4 text-sm">Rich whipping cream with 35% fat content. Perfect for
+                                desserts and sauces.</p>
+                            <div class="flex items-center justify-between">
+                                <span class="text-2xl font-bold text-green-600">KES 320</span>
+                                <span class="text-sm text-gray-500">per 500ml</span>
+                            </div>
+                            <button
+                                class="mt-4 w-full bg-green-600 hover:bg-green-700 text-white py-2 px-4 rounded-lg transition-colors">
+                                Order Now
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Product 6: Cottage Cheese -->
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow">
+                        <img src="https://images.unsplash.com/photo-1559561853-08451507cbe7?w=400&h=300&fit=crop"
+                            alt="Cottage Cheese" class="w-full h-48 object-cover">
+                        <div class="p-5">
+                            <h3 class="text-xl font-bold text-gray-800 mb-2">Cottage Cheese</h3>
+                            <p class="text-gray-600 mb-4 text-sm">Low-fat, high-protein cottage cheese. A healthy choice
+                                for fitness enthusiasts.</p>
+                            <div class="flex items-center justify-between">
+                                <span class="text-2xl font-bold text-green-600">KES 280</span>
+                                <span class="text-sm text-gray-500">per 500g</span>
+                            </div>
+                            <button
+                                class="mt-4 w-full bg-green-600 hover:bg-green-700 text-white py-2 px-4 rounded-lg transition-colors">
+                                Order Now
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Product 7: Ice Cream -->
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow">
+                        <img src="https://images.unsplash.com/photo-1535578562878-4ff2b50d3e42?w=400&h=300&fit=crop"
+                            alt="Ice Cream" class="w-full h-48 object-cover">
+                        <div class="p-5">
+                            <h3 class="text-xl font-bold text-gray-800 mb-2">Premium Ice Cream</h3>
+                            <p class="text-gray-600 mb-4 text-sm">Creamy vanilla ice cream made with real vanilla beans.
+                                Multiple flavors available.</p>
+                            <div class="flex items-center justify-between">
+                                <span class="text-2xl font-bold text-green-600">KES 650</span>
+                                <span class="text-sm text-gray-500">per liter</span>
+                            </div>
+                            <button
+                                class="mt-4 w-full bg-green-600 hover:bg-green-700 text-white py-2 px-4 rounded-lg transition-colors">
+                                Order Now
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Product 8: Flavored Milk -->
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow">
+                        <img src="https://images.unsplash.com/photo-1563218983-6ce815d1b02a?w=400&h=300&fit=crop"
+                            alt="Flavored Milk" class="w-full h-48 object-cover">
+                        <div class="p-5">
+                            <h3 class="text-xl font-bold text-gray-800 mb-2">Flavored Milk</h3>
+                            <p class="text-gray-600 mb-4 text-sm">Delicious chocolate and strawberry flavored milk. Kids
+                                and adults love it!</p>
+                            <div class="flex items-center justify-between">
+                                <span class="text-2xl font-bold text-green-600">KES 150</span>
+                                <span class="text-sm text-gray-500">per liter</span>
+                            </div>
+                            <button
+                                class="mt-4 w-full bg-green-600 hover:bg-green-700 text-white py-2 px-4 rounded-lg transition-colors">
+                                Order Now
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="bg-green-600 py-12">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Ready to Order?</h2>
+                <p class="text-xl text-white mb-8">Contact us today for bulk orders and special pricing</p>
+                <a href="contact.html"
+                    class="inline-block bg-white text-green-600 hover:bg-gray-100 px-8 py-3 rounded-lg font-semibold transition-colors">
+                    Get in Touch
+                </a>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8 md:py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4 text-green-400">Kevin & Frank Dairy</h3>
+                    <p class="text-gray-300">Providing fresh, quality dairy products to communities across Kenya since
+                        2010.</p>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4 text-green-400">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="products.html" class="text-gray-300 hover:text-green-400">Products</a></li>
+                        <li><a href="about.html" class="text-gray-300 hover:text-green-400">About Us</a></li>
+                        <li><a href="contact.html" class="text-gray-300 hover:text-green-400">Contact</a></li>
+                        <li><a href="login.html" class="text-gray-300 hover:text-green-400">Login</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4 text-green-400">Contact Info</h3>
+                    <ul class="space-y-2 text-gray-300">
+                        <li>WhatsApp: 0745922255</li>
+                        <li>Email: info@kevinfrankdairy.co.ke</li>
+                        <li>Follow us on social media</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2026 Kevin & Frank Dairy Cooperation. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
